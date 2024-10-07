@@ -80,46 +80,53 @@ professione: insegnante
 Assemblea costituente: fu una delle 5 donne entrate a far parte dela commissione speciale incaricata di elaborare e produrre il progetto di Costituzione (commissione dei 75)
 incarichi parlamentari: Componente della XI commissione lavoro e previdenza sociale ; componente della commissione parlamentare d'inchiesta sulla disoccupazione
 
-**Nadia Gallico Spano)
+**Nadia Gallico Spano**
 data di nascita: 02.06.1916
 luogo di nascita: Tunisi
-genitori: 
+genitori: italiani emigrati in Tunisia
 marito: 
 titolo di studio: 
 guerra: militante nella resistenza 
 partito politico: Partito Comunista Italiano 
 professione: 
-incarichi: Assemblea Costituente e Deputato della repubblica it (I, II legislatura)
+incarichi: Assemblea Costituente e Deputato della repubblica it (I, II legislatura). Ha partecipato alla fondazione dell'Unione Donne Italiane e del settimanale Noi Donne.  
 
-data di nascita: 
-luogo di nascita: 
+**Angela Gotelli**
+
+data di nascita: 28.02.1905
+luogo di nascita: Albareto
+genitori: padre medico
+marito: 
+titolo di studio: Laurea in filosofia
+guerra: partigiana
+partito politico: Democrazia Cristiana
+professione: insegnante
+incarichi: deputata assemblea costituente, deputata della repubblica italiana (I, II, III legislatura), sottosegretaria di stato del Ministero del lavoro e delle politiche sociali, sottosegretaria di stato del ministero della salute
+
+
+**Angela Maria Giudici Cingolani**
+
+data di nascita: 31.10.1896
+luogo di nascita: Roma
 genitori: 
 marito: 
-titolo di studio: 
+titolo di studio: laurea in lingue e letterature straniere
 guerra: 
-partito politico: 
-professione: 
-incarichi: 
+partito politico: Democrazia cristiana
+professione: ispettrice del lavoro, impeiegata
+incarichi: prima donna a ricoprire carica di sottosegretario di stato nel governo italiano
 
-data di nascita: 
-luogo di nascita: 
-genitori: 
-marito: 
-titolo di studio: 
-guerra: 
-partito politico: 
-professione: 
-incarichi: 
+**Nilde Iotti**
 
-data di nascita: 
-luogo di nascita: 
-genitori: 
+data di nascita: 10.04.1920 
+luogo di nascita: Reggio Emilia 
+genitori: Egidio, ferroviere e sindacalista, difficoltà economiche
 marito: 
-titolo di studio: 
+titolo di studio: laurea in lettere
 guerra: 
-partito politico: 
-professione: 
-incarichi: 
+partito politico: Partito Comunista italiano
+professione: insegnante
+incarichi: Membro della commissione per la cosituzione. Deputata della rep it I-XIII. Prima donna in storia d'IT a ricoprire la presidenza della Camera dei deputati. Fu anche europarlamentare. 
 
 data di nascita: 
 luogo di nascita: 
