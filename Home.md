@@ -252,35 +252,5 @@ partito politico: DC
 professione: insegnante
 incarichi: 
 
-data di nascita: 
-luogo di nascita: 
-genitori: 
-marito: 
-titolo di studio: 
-guerra: 
-partito politico: 
-professione: 
-incarichi: 
-
-
-data di nascita: 
-luogo di nascita: 
-genitori: 
-marito: 
-titolo di studio: 
-guerra: 
-partito politico: 
-professione: 
-incarichi:
-
-data di nascita: 
-luogo di nascita: 
-genitori: 
-marito: 
-titolo di studio: 
-guerra: 
-partito politico: 
-professione: 
-incarichi:
 
 
