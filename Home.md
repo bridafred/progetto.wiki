@@ -66,6 +66,18 @@ primi incarichi: presidente nazionale della FUCI (25-29)
 incarichi: deputato dell'assemblea costituente e deputato dela repubblica italiana (I, II, III, IV legislatura). Decise di ritirarsi dalla vita politica nel 63, per dedicarsi alo studio e attivtà pedagogiche. divenne membro della Commissione nazionale italiana presso unesco. Presidente del comitato italiano dell'OMEP, successivamente vicepresidente mondiale.FU anche vicepresidente mondiale dell'AMI, presidente dell'ONM, membro del CIDD. 
 
 
+**Filomena Delli Castelli**
+
+data di nascita: 28.09.1916
+luogo di nascita: Città Sant'Angelo
+genitori: 
+marito: 
+titol di studio: lurea in lettere e filosofia
+guerra: 
+partito politico: DC
+professione: insegnante
+incarichi: sindaco di Moltesilvano
+
 
 **Maria Federici, nata Anna Maria Agmben**
 
@@ -128,14 +140,116 @@ partito politico: Partito Comunista italiano
 professione: insegnante
 incarichi: Membro della commissione per la cosituzione. Deputata della rep it I-XIII. Prima donna in storia d'IT a ricoprire la presidenza della Camera dei deputati. Fu anche europarlamentare. 
 
-data di nascita: 
-luogo di nascita: 
+**Teresa Mattei**
+data di nascita: 01.02.1921
+luogo di nascita: Genova
+genitori:papà avvocato , importante dirigente del Partito d'Azione 
+marito: 
+titolo di studio: laurea in filosofia
+guerra: partigiana
+partito politico: PCI
+professione: insegnante
+incarichi: deputata assemblea costituente
+
+**Lina Merlin (all'anagrafe Angelina Merlin)**
+data di nascita: 15.10.1887 
+luogo di nascita: Pozzonovo
+genitori: 
+marito: 
+titolo di studio: Laurea in Lingua e Letteratura Francese
+guerra: partigiana
+partito politico: PSI
+professione: insegnante
+incarichi: prima donna eletta al Senato della Repubblica. Con la Legge Merlin vine abolita la prostituzione in Italia
+
+**Angiola Minella**
+data di nascita: 03.02.1920
+luogo di nascita: Torino
+genitori: 
+marito: 
+titolo di studio: laurea in lettere
+guerra: partigiana
+partito politico: PCI
+professione: insegnante
+incarichi: 
+
+**Riita MOntagnana**
+data di nascita: 06.01.1895
+luogo di nascita: Torino
 genitori: 
 marito: 
 titolo di studio: 
 guerra: 
-partito politico: 
+partito politico: PCI
+professione: artigiana 
+incarichi: 
+
+**Maria Nicotra**
+data di nascita: 06.07.1913
+luogo di nascita: Catania
+genitori: nobili
+marito: 
+guerra: volontaria Croce Rossa
+titol di studio:
+partito politico: DC 
 professione: 
+incarichi: 
+
+**Teresa Noce**
+data di nascita: 29.07.1900 
+luogo di nascita: Torino
+genitori:famiglia operaia 
+marito: 
+titolo di studio: perito tecnico-industriale
+guerra: proganda antifascista
+partito politico: PCI
+professione: sindacalista
+incarichi: una delle 5 donne che entra nella commissione dei 75
+
+**Ottavia Penna Buscemi**
+data di nascita: 12.04.1907
+luogo di nascita: Caltagirone
+genitori: figlia di barone e duchessa
+marito: medico Filippo Buscemi Galasso
+titolo di studio: 
+guerra: 
+partito politico: UQ, PNM 
+professione: 
+incarichi: prima donna candidata alla presidenza della Repubblica
+
+**Elettra Pollastrini**
+data di nascita: 15.07.1908
+luogo di nascita: Rieti
+genitori: 
+marito: 
+titolo di studio: 
+guerra: contro il franchismo, poi incarcerata in FR fino a fine II GM
+partito politico: PCI
+professione: 
+incarichi: 
+
+
+**Maria Maddalena Rossi**
+data di nascita: 29.09.1906
+luogo di nascita: Codevilla
+genitori: 
+marito: 
+titolo di studio: laurea in Chimica
+guerra: lotta antifascista
+partito politico: PCI
+professione: 
+incarichi: vicepresidente della federazione democratica internazionale femminile, sindaco di Portovenere
+
+**Vittoria Titomanlio**
+
+data di nascita: 22.04.1899
+luogo di nascita: Barletta
+genitori: 
+marito: 
+titolo di studio: 
+guerra: 
+partito politico: DC
+professione: insegnante
 incarichi: 
 
 data di nascita: 
@@ -148,15 +262,6 @@ partito politico:
 professione: 
 incarichi: 
 
-data di nascita: 
-luogo di nascita: 
-genitori: 
-marito: 
-titolo di studio: 
-guerra: 
-partito politico: 
-professione: 
-incarichi: 
 
 data di nascita: 
 luogo di nascita: 
@@ -166,7 +271,7 @@ titolo di studio:
 guerra: 
 partito politico: 
 professione: 
-incarichi: 
+incarichi:
 
 data di nascita: 
 luogo di nascita: 
@@ -176,57 +281,6 @@ titolo di studio:
 guerra: 
 partito politico: 
 professione: 
-incarichi: 
-
-data di nascita: 
-luogo di nascita: 
-genitori: 
-marito: 
-titolo di studio: 
-guerra: 
-partito politico: 
-professione: 
-incarichi: 
-
-data di nascita: 
-luogo di nascita: 
-genitori: 
-marito: 
-titolo di studio: 
-guerra: 
-partito politico: 
-professione: 
-incarichi: 
-
-data di nascita: 
-luogo di nascita: 
-genitori: 
-marito: 
-titolo di studio: 
-guerra: 
-partito politico: 
-professione: 
-incarichi: 
-
-data di nascita: 
-luogo di nascita: 
-genitori: 
-marito: 
-titolo di studio: 
-guerra: 
-partito politico: 
-professione: 
-incarichi: 
-
-data di nascita: 
-luogo di nascita: 
-genitori: 
-marito: 
-titolo di studio: 
-guerra: 
-partito politico: 
-professione: 
-incarichi: 
-
+incarichi:
 
 
