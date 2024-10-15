@@ -8,3 +8,12 @@ This is intended to be a comparative study between the female and male fiigures 
 1. **What kind of education did the women who were elected to the constituent assembly have?**
 2. **Does their education influence the governmental positions to which they will be assigned?**
 3. **What social background did they come from? Is their social background related to the political party thy belong to?**
+
+
+Informations
+* Date of birth
+* Place of birth
+* Father's profession
+* Education
+* Membership in institutions
+* Years of government service
