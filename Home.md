@@ -7,4 +7,4 @@ This project aims to analyze and compare the male and female figures who were pa
 > First phase
 * Research question: https://github.com/bridafred/progetto.wiki.git
 * List of deputies: https://github.com/bridafred/progetto.wiki.git
-* Informations catalogue: https://github.com/bridafred/progetto.wiki.git
+* Information catalogue: https://github.com/bridafred/progetto.wiki.git
