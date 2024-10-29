@@ -7,7 +7,8 @@ This is intended to be a comparative study between the female and male fiigures 
 ** Research questions**
 1. **What kind of education did the women who were elected to the constituent assembly have?**
 2. **Does their education influence the governmental positions to which they will be assigned?**
-3. **What social background did they come from? Is their social background related to the political party thy belong to?**
+3. **Does gender influence the political fields in which these women play a role? Which political environments remain exclusively male?**
+4. **What social background did they come from? Is their social background related to the political party thy belong to?**
 
 
 Informations
