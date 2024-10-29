@@ -1,4 +1,4 @@
-subjects 
+**subjects**
 
 * name
 * date of birth 
@@ -8,7 +8,7 @@ subjects
 * occupation
 * years of government service
 
-institutions 
+**institutions**
 * name 
 * place
 * years of membership 
