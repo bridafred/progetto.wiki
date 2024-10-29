@@ -7,4 +7,4 @@ This project aims to analyze and compare the male and female figures who were pa
 > First phase
 * research question
 * list od deputies
-* information catalogue
+* https://github.com/bridafred/progetto.wiki.git
